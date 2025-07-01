@@ -29,4 +29,6 @@ Per aggiungere o modificare un contatto su questa lista e' sufficiente inviare u
 | Mediaset | [Canale 5 diretta](https://www.mediasetplay.mediaset.it/diretta/canale5_cC5) | TBD | TBD |
 | RAI | [Raiplay RAI1 diretta](https://www.raiplay.it/dirette/rai1) | Maxmind, Neustar, Akamai | TBD |
 | Sisal | n/a | TBD | TBD |
-
+| Discovery Plus | https://www.discoveryplus.com/ | N/A | support@discoveryplus.it |
+| Comune Siena | https://www.comune.siena.it/ | N/A | comune.siena@postacert.toscana.it |
+| Azienda Ospedaliera Universitaria Integrata Verona | https://www.aovr.veneto.it/ | N/A | protocollo.aovr@pecveneto.it , sistemi.informativi@aovr.veneto.it |
