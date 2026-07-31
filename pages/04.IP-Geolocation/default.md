@@ -14,7 +14,7 @@ Dopo trasferimenti di indirizzi IP spesso i servizi di geolocalizzazione non si 
 * opzionali sono invece gli attributi *language* e *geoloc*, cosi' come anche i *geofeed* ([RFC8805](https://datatracker.ietf.org/doc/html/rfc8805));
 * Si consiglia di aspettare qualche giorno o settimana dopo la modifica degli oggetti nel RIPE DB, per permettere ai servizi di geolocalizzazione di aggiornare i propri database automaticamente;
 * Controllare le seguenti liste, facendo un check con ogni singolo provider e far richiesta di aggiornamento la dove necessario:
-  * [The Brothers WISP Geo and VPN](https://thebrotherswisp.com/index.php/geo-and-vpn/)
+  * [The Brothers WISP Geo and VPN](https://thebrotherswisp.com/geo-and-vpn)
   * [RIPE: list of geolocation providers](https://www.ripe.net/manage-ips-and-asns/db/tools/geolocation-in-the-ripe-database)
 * Anche qua si consiglia di aspettare qualche giorno per permettere ai content provider italiani di aggiornare i sistemi automaticamente;
 * dopodichè si passa ai content provider italiani, scopo principale di questa pagina.
@@ -29,4 +29,5 @@ Per aggiungere o modificare un contatto su questa lista e' sufficiente inviare u
 | Mediaset | [Canale 5 diretta](https://www.mediasetplay.mediaset.it/diretta/canale5_cC5) | TBD | TBD |
 | RAI | [Raiplay RAI1 diretta](https://www.raiplay.it/dirette/rai1) | Maxmind, Neustar, Akamai | TBD |
 | Sisal | n/a | TBD | TBD |
+| Akamai | [IPv4 check](https://whatismyip.akamai.com/advanced) & [IPv6 check](https://ipv6.whatismyip.akamai.com/advanced) | Akamai | TBD |
 
